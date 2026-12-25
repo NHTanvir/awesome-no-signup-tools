@@ -1,0 +1,7 @@
+name = "ToffeeShare"
+url = "https://toffeeshare.com/"
+category = "text"
+blurb = "Shares a file straight from your device while the page stays open."
+client_side = false
+open_source = false
+ads = false

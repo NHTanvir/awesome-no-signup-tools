@@ -1,0 +1,8 @@
+name = "Transform"
+url = "https://transform.tools/"
+category = "code"
+blurb = "Converts between JSON, TypeScript, JSX, GraphQL, CSS and other formats."
+client_side = false
+open_source = true
+repo = "https://github.com/ritz078/transform"
+ads = false
