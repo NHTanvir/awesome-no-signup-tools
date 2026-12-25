@@ -1,0 +1,8 @@
+name = "Sqlime"
+url = "https://sqlime.org/"
+category = "playgrounds"
+blurb = "Runs SQL on a SQLite database in the browser."
+client_side = true
+open_source = true
+repo = "https://github.com/nalgeon/sqlime"
+ads = false
