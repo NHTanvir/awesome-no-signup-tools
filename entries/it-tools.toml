@@ -1,0 +1,8 @@
+name = "IT Tools"
+url = "https://it-tools.tech/"
+category = "code"
+blurb = "Dozens of small tools for hashes, tokens, dates, encoders and converters."
+client_side = true
+open_source = true
+repo = "https://github.com/CorentinTh/it-tools"
+ads = false

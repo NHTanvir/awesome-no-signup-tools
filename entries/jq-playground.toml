@@ -1,0 +1,8 @@
+name = "jq Playground"
+url = "https://play.jqlang.org/"
+category = "playgrounds"
+blurb = "Runs a jq filter on your JSON."
+client_side = true
+open_source = true
+repo = "https://github.com/jqlang/playground"
+ads = false

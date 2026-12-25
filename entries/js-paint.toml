@@ -1,0 +1,8 @@
+name = "JS Paint"
+url = "https://jspaint.app/"
+category = "images"
+blurb = "A copy of the classic MS Paint."
+client_side = true
+open_source = true
+repo = "https://github.com/1j01/jspaint"
+ads = false

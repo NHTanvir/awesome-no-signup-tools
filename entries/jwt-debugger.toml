@@ -1,0 +1,7 @@
+name = "JWT Debugger"
+url = "https://www.jwt.io/"
+category = "code"
+blurb = "Decodes a JSON Web Token and checks its signature."
+client_side = false
+open_source = false
+ads = false

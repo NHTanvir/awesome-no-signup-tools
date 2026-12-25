@@ -1,0 +1,8 @@
+name = "JSON Crack"
+url = "https://jsoncrack.com/editor"
+category = "code"
+blurb = "Shows JSON, YAML, CSV or XML as a graph."
+client_side = true
+open_source = true
+repo = "https://github.com/AykutSarac/jsoncrack.com"
+ads = false
