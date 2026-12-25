@@ -1,0 +1,7 @@
+name = "BrowserLeaks"
+url = "https://browserleaks.com/"
+category = "security"
+blurb = "Shows what your browser gives away, such as its canvas fingerprint."
+client_side = false
+open_source = false
+ads = false

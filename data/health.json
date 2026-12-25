@@ -1,0 +1,191 @@
+{
+  "checked": "2026-12-23",
+  "entries": {
+    "asciiflow": {
+      "state": "ok"
+    },
+    "ast-explorer": {
+      "state": "ok"
+    },
+    "autodraw": {
+      "state": "ok"
+    },
+    "babel-repl": {
+      "state": "ok"
+    },
+    "beepbox": {
+      "state": "ok"
+    },
+    "bentopdf": {
+      "state": "ok"
+    },
+    "bitwarden-password-generator": {
+      "state": "ok"
+    },
+    "browserleaks": {
+      "state": "ok"
+    },
+    "carbon": {
+      "state": "ok"
+    },
+    "compiler-explorer": {
+      "state": "ok"
+    },
+    "crontab-guru": {
+      "state": "ok"
+    },
+    "css-gradient": {
+      "state": "ok"
+    },
+    "cubic-bezier": {
+      "state": "ok"
+    },
+    "cyberchef": {
+      "state": "ok"
+    },
+    "desmos-graphing-calculator": {
+      "state": "ok"
+    },
+    "diffchecker": {
+      "state": "ok"
+    },
+    "dillinger": {
+      "state": "ok"
+    },
+    "draw-io": {
+      "state": "ok"
+    },
+    "duckdb-shell": {
+      "state": "ok"
+    },
+    "excalidraw": {
+      "state": "ok"
+    },
+    "explainshell": {
+      "state": "ok"
+    },
+    "filepizza": {
+      "state": "ok"
+    },
+    "geogebra-calculator": {
+      "state": "ok"
+    },
+    "get-waves": {
+      "state": "ok"
+    },
+    "go-playground": {
+      "state": "ok"
+    },
+    "graphviz-online": {
+      "state": "ok"
+    },
+    "it-tools": {
+      "state": "ok"
+    },
+    "jq-playground": {
+      "state": "ok"
+    },
+    "js-paint": {
+      "state": "ok"
+    },
+    "json-crack": {
+      "state": "ok"
+    },
+    "jwt-debugger": {
+      "state": "ok"
+    },
+    "kroki": {
+      "state": "ok"
+    },
+    "languagetool": {
+      "state": "ok"
+    },
+    "mapshaper": {
+      "state": "ok"
+    },
+    "markdown-live-preview": {
+      "state": "ok"
+    },
+    "mermaid-live-editor": {
+      "state": "ok"
+    },
+    "minipaint": {
+      "state": "ok"
+    },
+    "oklch-color-picker": {
+      "state": "ok"
+    },
+    "overpass-turbo": {
+      "state": "ok"
+    },
+    "p5-js-web-editor": {
+      "state": "ok"
+    },
+    "pairdrop": {
+      "state": "ok"
+    },
+    "pdf-js-viewer": {
+      "state": "ok"
+    },
+    "python-tutor": {
+      "state": "ok"
+    },
+    "rawgraphs": {
+      "state": "ok"
+    },
+    "ray-so": {
+      "state": "ok"
+    },
+    "regex101": {
+      "state": "ok"
+    },
+    "rust-playground": {
+      "state": "ok"
+    },
+    "song-maker": {
+      "state": "ok"
+    },
+    "sqlime": {
+      "state": "ok"
+    },
+    "sqlite-viewer": {
+      "state": "ok"
+    },
+    "squoosh": {
+      "state": "ok"
+    },
+    "stackedit": {
+      "state": "ok"
+    },
+    "svg-path-editor": {
+      "state": "ok"
+    },
+    "svgomg": {
+      "state": "ok"
+    },
+    "tldraw": {
+      "state": "ok"
+    },
+    "toffeeshare": {
+      "state": "ok"
+    },
+    "transform": {
+      "state": "ok"
+    },
+    "typescript-playground": {
+      "state": "ok"
+    },
+    "vert": {
+      "state": "ok"
+    },
+    "virustotal": {
+      "state": "ok"
+    },
+    "webaim-contrast-checker": {
+      "state": "ok"
+    },
+    "wormhole": {
+      "state": "ok"
+    }
+  }
+}

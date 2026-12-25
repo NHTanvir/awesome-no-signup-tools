@@ -1,0 +1,8 @@
+name = "Carbon"
+url = "https://carbon.now.sh/"
+category = "design"
+blurb = "Turns source code into a picture."
+client_side = false
+open_source = true
+repo = "https://github.com/carbon-app/carbon"
+ads = true

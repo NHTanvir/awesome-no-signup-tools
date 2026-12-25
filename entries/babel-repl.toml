@@ -1,0 +1,8 @@
+name = "Babel REPL"
+url = "https://babeljs.io/repl"
+category = "playgrounds"
+blurb = "Shows what Babel makes of your JavaScript."
+client_side = true
+open_source = true
+repo = "https://github.com/babel/website"
+ads = false
