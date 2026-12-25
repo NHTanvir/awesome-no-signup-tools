@@ -1,0 +1,50 @@
+name: PR
+
+on:
+  pull_request:
+    branches: [develop]
+
+permissions:
+  contents: read
+
+jobs:
+  entry-check:
+    runs-on: ubuntu-latest
+    env:
+      BASE: origin/${{ github.base_ref }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+      - id: changes
+        run: python scripts/pr_check.py --base "$BASE" --outputs "$GITHUB_OUTPUT"
+      - name: Check the changed files
+        run: python scripts/pr_check.py --base "$BASE"
+      - name: Open the new URL
+        if: steps.changes.outputs.entries != ''
+        env:
+          ENTRIES: ${{ steps.changes.outputs.entries }}
+        run: |
+          # shellcheck disable=SC2086
+          python scripts/health.py $ENTRIES
+      - uses: astral-sh/setup-uv@v7
+        if: steps.changes.outputs.code == 'true'
+      - name: Check the code
+        if: steps.changes.outputs.code == 'true'
+        run: |
+          uv sync --locked
+          uv run ruff check .
+          uv run ruff format --check .
+          uv run mypy
+          uv run pytest
+          uv run --python 3.11 pytest
+      - uses: actions/setup-node@v7
+        if: steps.changes.outputs.code == 'true'
+        with:
+          node-version: 24
+      - name: Lint the rendered README
+        if: steps.changes.outputs.code == 'true'
+        run: python scripts/render.py && npx awesome-lint@2.3.0
