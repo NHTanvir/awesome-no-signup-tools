@@ -1,0 +1,7 @@
+name = "WebAIM Contrast Checker"
+url = "https://webaim.org/resources/contrastchecker/"
+category = "design"
+blurb = "Checks text and background colors against the WCAG contrast levels."
+client_side = true
+open_source = false
+ads = false
