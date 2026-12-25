@@ -1,0 +1,8 @@
+name = "Markdown Live Preview"
+url = "https://markdownlivepreview.com/"
+category = "text"
+blurb = "Shows the rendered page next to your Markdown."
+client_side = true
+open_source = true
+repo = "https://github.com/tanabe/markdown-live-preview"
+ads = false
