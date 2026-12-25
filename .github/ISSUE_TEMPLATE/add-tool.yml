@@ -1,0 +1,44 @@
+name: Add a tool
+description: Suggest a free browser tool that works without an account (if you cannot open a PR)
+title: "Add: "
+labels: [add-tool]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Address of the page where the tool runs (no affiliate or tracking parts)
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [images, pdf, diagrams, code, playgrounds, text, design, audio-video, security, math-maps]
+    validations:
+      required: true
+  - type: input
+    id: blurb
+    attributes:
+      label: What it does (one sentence, your own words, at most 140 characters)
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Source repository (if it is open source)
+  - type: checkboxes
+    id: flags
+    attributes:
+      label: Checks
+      options:
+        - label: The main task works without an account, an email address or a payment.
+          required: true
+        - label: The input never leaves the browser.
+        - label: The page shows ads.
+        - label: I made this tool.
