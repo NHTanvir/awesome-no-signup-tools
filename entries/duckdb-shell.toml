@@ -1,0 +1,8 @@
+name = "DuckDB Shell"
+url = "https://shell.duckdb.org/"
+category = "playgrounds"
+blurb = "Runs DuckDB in the browser, also on your own CSV and Parquet files."
+client_side = true
+open_source = true
+repo = "https://github.com/duckdb/duckdb-wasm"
+ads = false

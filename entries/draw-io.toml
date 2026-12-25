@@ -1,0 +1,8 @@
+name = "draw.io"
+url = "https://app.diagrams.net/"
+category = "diagrams"
+blurb = "Editor for flowcharts, UML and network plans that saves to your own files."
+client_side = true
+open_source = true
+repo = "https://github.com/jgraph/drawio"
+ads = false

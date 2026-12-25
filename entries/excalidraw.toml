@@ -1,0 +1,8 @@
+name = "Excalidraw"
+url = "https://excalidraw.com/"
+category = "diagrams"
+blurb = "Whiteboard with a hand-drawn look for sketches and diagrams."
+client_side = true
+open_source = true
+repo = "https://github.com/excalidraw/excalidraw"
+ads = false

@@ -1,0 +1,8 @@
+name = "explainshell"
+url = "https://explainshell.com/"
+category = "code"
+blurb = "Explains each part of a shell command from its manual page."
+client_side = false
+open_source = true
+repo = "https://github.com/idank/explainshell"
+ads = false

@@ -1,0 +1,8 @@
+name = "Go Playground"
+url = "https://go.dev/play/"
+category = "playgrounds"
+blurb = "Compiles and runs small Go programs."
+client_side = false
+open_source = true
+repo = "https://github.com/golang/playground"
+ads = false

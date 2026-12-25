@@ -1,0 +1,8 @@
+name = "FilePizza"
+url = "https://file.pizza/"
+category = "text"
+blurb = "Sends a file from your open browser tab to another one by link."
+client_side = false
+open_source = true
+repo = "https://github.com/kern/filepizza"
+ads = false

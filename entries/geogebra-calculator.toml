@@ -1,0 +1,7 @@
+name = "GeoGebra Calculator"
+url = "https://www.geogebra.org/calculator"
+category = "math-maps"
+blurb = "Algebra, geometry, 3D and statistics in one calculator."
+client_side = true
+open_source = false
+ads = true

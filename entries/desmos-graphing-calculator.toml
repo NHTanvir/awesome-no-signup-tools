@@ -1,0 +1,7 @@
+name = "Desmos Graphing Calculator"
+url = "https://www.desmos.com/calculator"
+category = "math-maps"
+blurb = "Draws graphs of functions and tables."
+client_side = true
+open_source = false
+ads = false
