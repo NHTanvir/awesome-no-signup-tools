@@ -1,0 +1,8 @@
+name = "SVGOMG"
+url = "https://jakearchibald.github.io/svgomg/"
+category = "images"
+blurb = "Shrinks SVG files, with a switch for each optimization."
+client_side = true
+open_source = true
+repo = "https://github.com/jakearchibald/svgomg"
+ads = false

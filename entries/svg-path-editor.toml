@@ -1,0 +1,8 @@
+name = "SVG Path Editor"
+url = "https://yqnn.github.io/svg-path-editor/"
+category = "images"
+blurb = "Edits an SVG path by dragging its points or changing its commands."
+client_side = true
+open_source = true
+repo = "https://github.com/Yqnn/svg-path-editor"
+ads = false

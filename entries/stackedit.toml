@@ -1,0 +1,8 @@
+name = "StackEdit"
+url = "https://stackedit.io/app"
+category = "text"
+blurb = "Markdown editor with a live preview that keeps files in the browser."
+client_side = true
+open_source = true
+repo = "https://github.com/benweet/stackedit"
+ads = false
