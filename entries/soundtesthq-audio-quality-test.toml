@@ -1,0 +1,8 @@
+name = "SoundTestHQ Audio Quality Test"
+url = "https://soundtesthq.com/audio-quality-test"
+category = "audio-video"
+blurb = "Analyzes local WAV/FLAC/MP3 files for peak dBFS, clipping, and FFT spectral cutoff in browser RAM, plus a blind listening quiz."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
