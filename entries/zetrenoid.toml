@@ -1,0 +1,7 @@
+name = "Zetrenoid"
+url = "https://zetrenoid.com/"
+category = "math-maps"
+blurb = "Cleans, validates, merges and converts CSV, Excel, JSONL, Parquet and SQLite files in the browser."
+client_side = true
+open_source = false
+ads = false
