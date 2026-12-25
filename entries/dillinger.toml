@@ -1,0 +1,8 @@
+name = "Dillinger"
+url = "https://dillinger.io/"
+category = "text"
+blurb = "Markdown editor with a live preview and export."
+client_side = false
+open_source = true
+repo = "https://github.com/joemccann/dillinger"
+ads = false

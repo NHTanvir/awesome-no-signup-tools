@@ -1,0 +1,7 @@
+name = "Diffchecker"
+url = "https://www.diffchecker.com/"
+category = "text"
+blurb = "Compares two texts, images or documents."
+client_side = false
+open_source = false
+ads = false
