@@ -1,0 +1,8 @@
+name = "LanguageTool"
+url = "https://languagetool.org/"
+category = "text"
+blurb = "Checks grammar and spelling in many languages."
+client_side = false
+open_source = true
+repo = "https://github.com/languagetool-org/languagetool"
+ads = false

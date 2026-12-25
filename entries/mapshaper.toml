@@ -1,0 +1,8 @@
+name = "Mapshaper"
+url = "https://mapshaper.org/"
+category = "math-maps"
+blurb = "Simplifies, edits and converts Shapefile, GeoJSON and TopoJSON."
+client_side = true
+open_source = true
+repo = "https://github.com/mbloch/mapshaper"
+ads = false

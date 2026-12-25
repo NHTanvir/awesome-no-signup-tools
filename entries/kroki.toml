@@ -1,0 +1,8 @@
+name = "Kroki"
+url = "https://kroki.io/"
+category = "diagrams"
+blurb = "Draws PlantUML, Graphviz, Mermaid and many other text formats."
+client_side = false
+open_source = true
+repo = "https://github.com/yuzutech/kroki"
+ads = true
