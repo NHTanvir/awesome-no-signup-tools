@@ -1,0 +1,8 @@
+name = "OKLCH Color Picker"
+url = "https://oklch.com/"
+category = "design"
+blurb = "Picks a color in the OKLCH space and converts it to other formats."
+client_side = true
+open_source = true
+repo = "https://github.com/evilmartians/oklch-picker"
+ads = false
