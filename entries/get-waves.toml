@@ -1,0 +1,7 @@
+name = "Get Waves"
+url = "https://getwaves.io/"
+category = "design"
+blurb = "Makes SVG waves for the edge of a page section."
+client_side = true
+open_source = false
+ads = false

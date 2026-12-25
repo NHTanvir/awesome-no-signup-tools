@@ -1,0 +1,8 @@
+name = "Graphviz Online"
+url = "https://dreampuf.github.io/GraphvizOnline/"
+category = "diagrams"
+blurb = "Draws a graph from DOT text."
+client_side = true
+open_source = true
+repo = "https://github.com/dreampuf/GraphvizOnline"
+ads = false
