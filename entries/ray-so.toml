@@ -1,0 +1,8 @@
+name = "Ray.so"
+url = "https://ray.so/"
+category = "design"
+blurb = "Turns code into a picture with a window frame and a background."
+client_side = false
+open_source = true
+repo = "https://github.com/raycast/ray-so"
+ads = false

@@ -1,0 +1,8 @@
+name = "PairDrop"
+url = "https://pairdrop.net/"
+category = "text"
+blurb = "Sends files between devices on the same network, or through a room code."
+client_side = false
+open_source = true
+repo = "https://github.com/schlagmichdoch/PairDrop"
+ads = false

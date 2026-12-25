@@ -1,0 +1,8 @@
+name = "Overpass Turbo"
+url = "https://overpass-turbo.eu/"
+category = "math-maps"
+blurb = "Queries OpenStreetMap and shows the result on a map."
+client_side = false
+open_source = true
+repo = "https://github.com/tyrasd/overpass-turbo"
+ads = false

@@ -1,0 +1,7 @@
+name = "Python Tutor"
+url = "https://pythontutor.com/"
+category = "playgrounds"
+blurb = "Runs code step by step and draws the variables and objects."
+client_side = false
+open_source = false
+ads = false

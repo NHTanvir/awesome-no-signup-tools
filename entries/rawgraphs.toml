@@ -1,0 +1,8 @@
+name = "RAWGraphs"
+url = "https://app.rawgraphs.io/"
+category = "math-maps"
+blurb = "Makes less common chart types from a table you paste."
+client_side = true
+open_source = true
+repo = "https://github.com/rawgraphs/rawgraphs-app"
+ads = false

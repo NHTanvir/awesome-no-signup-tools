@@ -1,0 +1,8 @@
+name = "Mermaid Live Editor"
+url = "https://mermaid.live/"
+category = "diagrams"
+blurb = "Turns Mermaid text into a diagram while you type."
+client_side = true
+open_source = true
+repo = "https://github.com/mermaid-js/mermaid-live-editor"
+ads = false

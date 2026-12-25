@@ -1,0 +1,8 @@
+name = "miniPaint"
+url = "https://viliusle.github.io/miniPaint/"
+category = "images"
+blurb = "Image editor with layers, filters and the usual drawing tools."
+client_side = true
+open_source = true
+repo = "https://github.com/viliusle/miniPaint"
+ads = false

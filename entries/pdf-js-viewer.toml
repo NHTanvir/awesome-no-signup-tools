@@ -1,0 +1,8 @@
+name = "PDF.js Viewer"
+url = "https://mozilla.github.io/pdf.js/web/viewer.html"
+category = "pdf"
+blurb = "Opens a PDF file from your computer in the browser."
+client_side = true
+open_source = true
+repo = "https://github.com/mozilla/pdf.js"
+ads = false
