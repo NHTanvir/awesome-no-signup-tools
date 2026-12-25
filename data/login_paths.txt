@@ -1,0 +1,20 @@
+# Path words that mean a login or signup page. Compared with the words of the final URL's path.
+login
+log-in
+logon
+signin
+sign-in
+sign_in
+signup
+sign-up
+sign_up
+register
+registration
+join
+auth
+oauth
+sso
+account
+accounts
+get-started
+create-account

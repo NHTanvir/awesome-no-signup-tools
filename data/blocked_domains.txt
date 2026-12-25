@@ -1,0 +1,24 @@
+# Shorteners, tool directories, app stores and link farms. An entry links the tool itself.
+bit.ly
+tinyurl.com
+t.co
+goo.gl
+ow.ly
+is.gd
+buff.ly
+rebrand.ly
+cutt.ly
+shorturl.at
+lnkd.in
+linktr.ee
+producthunt.com
+alternativeto.net
+futurepedia.io
+theresanaiforthat.com
+toolify.ai
+aitools.fyi
+topai.tools
+awesome-online-tools.com
+chromewebstore.google.com
+apps.apple.com
+play.google.com

@@ -1,0 +1,50 @@
+# Category ids in README order. Every entry uses one of these ids.
+[[category]]
+id = "images"
+title = "Images"
+intro = "Draw, edit and shrink pictures and icons."
+
+[[category]]
+id = "pdf"
+title = "PDF and File Conversion"
+intro = "Open, merge, split and convert files."
+
+[[category]]
+id = "diagrams"
+title = "Diagrams and Whiteboards"
+intro = "Sketch by hand, or draw a diagram from text."
+
+[[category]]
+id = "code"
+title = "Developer Tools"
+intro = "Decode, convert, explain and look things up."
+
+[[category]]
+id = "playgrounds"
+title = "Code Playgrounds"
+intro = "Run a few lines of code without installing anything."
+
+[[category]]
+id = "text"
+title = "Text and File Sharing"
+intro = "Write Markdown, compare texts and send files."
+
+[[category]]
+id = "design"
+title = "Color, CSS and Type"
+intro = "Pick colors, shape curves and copy the CSS."
+
+[[category]]
+id = "audio-video"
+title = "Audio and Video"
+intro = "Cut sound and video, and write short tunes."
+
+[[category]]
+id = "security"
+title = "Privacy and Security Checks"
+intro = "Test a file, a website, a password or your own browser."
+
+[[category]]
+id = "math-maps"
+title = "Math, Maps and Data"
+intro = "Plot functions, open data files and draw on maps."
