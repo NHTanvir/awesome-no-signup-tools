@@ -1,0 +1,7 @@
+name = "VirusTotal"
+url = "https://www.virustotal.com/gui/home/upload"
+category = "security"
+blurb = "Checks a file, link or domain with many antivirus engines."
+client_side = false
+open_source = false
+ads = false

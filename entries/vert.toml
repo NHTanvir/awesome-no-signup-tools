@@ -1,0 +1,8 @@
+name = "VERT"
+url = "https://vert.sh/"
+category = "pdf"
+blurb = "Converts images, audio and documents on your device; video goes to a server."
+client_side = false
+open_source = true
+repo = "https://github.com/VERT-sh/VERT"
+ads = false

@@ -1,0 +1,8 @@
+name = "TypeScript Playground"
+url = "https://www.typescriptlang.org/play"
+category = "playgrounds"
+blurb = "Checks and runs TypeScript, and shows the JavaScript it becomes."
+client_side = true
+open_source = true
+repo = "https://github.com/microsoft/TypeScript-Website"
+ads = false

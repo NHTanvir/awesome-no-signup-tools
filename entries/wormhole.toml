@@ -1,0 +1,7 @@
+name = "Wormhole"
+url = "https://wormhole.app/"
+category = "text"
+blurb = "Shares an encrypted file by link for up to a day."
+client_side = false
+open_source = false
+ads = false

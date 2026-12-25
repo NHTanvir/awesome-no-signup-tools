@@ -1,0 +1,7 @@
+name = "tldraw"
+url = "https://www.tldraw.com/"
+category = "diagrams"
+blurb = "Whiteboard that opens at once; an account is only needed to share."
+client_side = false
+open_source = false
+ads = false

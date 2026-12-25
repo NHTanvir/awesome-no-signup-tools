@@ -1,0 +1,8 @@
+name = "SQLite Viewer"
+url = "https://inloop.github.io/sqlite-viewer/"
+category = "math-maps"
+blurb = "Opens a SQLite file and shows its tables."
+client_side = true
+open_source = true
+repo = "https://github.com/inloop/sqlite-viewer"
+ads = false

@@ -1,0 +1,8 @@
+name = "Squoosh"
+url = "https://squoosh.app/"
+category = "images"
+blurb = "Compresses and converts an image, with the original and the result side by side."
+client_side = true
+open_source = true
+repo = "https://github.com/GoogleChromeLabs/squoosh"
+ads = false

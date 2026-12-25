@@ -1,0 +1,7 @@
+name = "Song Maker"
+url = "https://musiclab.chromeexperiments.com/Song-Maker/"
+category = "audio-video"
+blurb = "Plays a melody that you paint on a grid."
+client_side = true
+open_source = false
+ads = false

@@ -1,0 +1,8 @@
+name = "Rust Playground"
+url = "https://play.rust-lang.org/"
+category = "playgrounds"
+blurb = "Compiles and runs small Rust programs."
+client_side = false
+open_source = true
+repo = "https://github.com/rust-lang/rust-playground"
+ads = false
