@@ -1,0 +1,7 @@
+name = "regex101"
+url = "https://regex101.com/"
+category = "code"
+blurb = "Tests a regular expression and explains each part of it."
+client_side = false
+open_source = false
+ads = true
