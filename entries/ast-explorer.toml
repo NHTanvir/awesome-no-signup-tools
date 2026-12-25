@@ -1,0 +1,8 @@
+name = "AST Explorer"
+url = "https://astexplorer.net/"
+category = "code"
+blurb = "Shows the syntax tree that a parser makes from your code."
+client_side = true
+open_source = true
+repo = "https://github.com/fkling/astexplorer"
+ads = false

@@ -1,0 +1,8 @@
+name = "Cubic Bezier"
+url = "https://cubic-bezier.com/"
+category = "design"
+blurb = "Shapes and compares CSS easing curves."
+client_side = true
+open_source = true
+repo = "https://github.com/LeaVerou/cubic-bezier"
+ads = true

@@ -1,0 +1,7 @@
+name = "Crontab Guru"
+url = "https://crontab.guru/"
+category = "code"
+blurb = "Explains a cron schedule in plain English."
+client_side = true
+open_source = false
+ads = false

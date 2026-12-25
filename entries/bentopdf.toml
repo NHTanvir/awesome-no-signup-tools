@@ -1,0 +1,8 @@
+name = "BentoPDF"
+url = "https://www.bentopdf.com/"
+category = "pdf"
+blurb = "Merges, splits, compresses and converts PDF files on your device."
+client_side = true
+open_source = true
+repo = "https://github.com/alam00000/bentopdf"
+ads = false

@@ -1,0 +1,8 @@
+name = "Compiler Explorer"
+url = "https://godbolt.org/"
+category = "playgrounds"
+blurb = "Compiles code in many languages and shows the assembly."
+client_side = false
+open_source = true
+repo = "https://github.com/compiler-explorer/compiler-explorer"
+ads = false

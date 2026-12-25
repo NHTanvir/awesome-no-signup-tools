@@ -1,0 +1,7 @@
+name = "AutoDraw"
+url = "https://www.autodraw.com/"
+category = "diagrams"
+blurb = "Suggests clean drawings that match your rough sketch."
+client_side = false
+open_source = false
+ads = false

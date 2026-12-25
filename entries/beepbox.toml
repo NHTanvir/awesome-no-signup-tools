@@ -1,0 +1,8 @@
+name = "BeepBox"
+url = "https://www.beepbox.co/"
+category = "audio-video"
+blurb = "Writes short chiptunes and stores the song in the link."
+client_side = true
+open_source = true
+repo = "https://github.com/johnnesky/beepbox"
+ads = false

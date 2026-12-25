@@ -1,0 +1,7 @@
+name = "CSS Gradient"
+url = "https://cssgradient.io/"
+category = "design"
+blurb = "Builds a gradient and gives you the CSS."
+client_side = true
+open_source = false
+ads = true

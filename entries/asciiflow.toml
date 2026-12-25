@@ -1,0 +1,8 @@
+name = "ASCIIFlow"
+url = "https://asciiflow.com/"
+category = "diagrams"
+blurb = "Draws boxes, lines and arrows as plain text characters."
+client_side = true
+open_source = true
+repo = "https://github.com/lewish/asciiflow"
+ads = false

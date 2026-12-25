@@ -1,0 +1,8 @@
+name = "CyberChef"
+url = "https://gchq.github.io/CyberChef/"
+category = "code"
+blurb = "Encodes, decodes, encrypts, compresses and parses data in steps."
+client_side = true
+open_source = true
+repo = "https://github.com/gchq/CyberChef"
+ads = false
