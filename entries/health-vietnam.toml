@@ -1,0 +1,8 @@
+name = "Health Vietnam"
+url = "https://healthvietnam.com/"
+category = "math-maps"
+blurb = "Browser-private clinical calculators, evidence-based health quizzes, and medical directory without login or PHI upload."
+client_side = true
+open_source = false
+ads = true
+maintainer = false
