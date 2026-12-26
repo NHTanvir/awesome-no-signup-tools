@@ -1,0 +1,16 @@
+name = "Drawnix"
+url = "https://freewebapp.pages.dev/drawnix"
+category = "diagrams"
+blurb = "Whiteboard for sketching diagrams and mind maps in the browser, no signup."
+client_side = true
+open_source = false
+ads = true
+maintainer = false
+
+
+
+
+
+
+
+
