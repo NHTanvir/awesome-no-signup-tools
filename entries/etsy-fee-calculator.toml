@@ -1,0 +1,9 @@
+name = "Etsy Fee Calculator"
+url = "https://etsy-fee-calculator-six.vercel.app/"
+category = "math-maps"
+blurb = "Shows what an Etsy sale leaves after listing, transaction, payment and Offsite Ads fees, with profit and break-even price."
+client_side = true
+open_source = true
+repo = "https://github.com/KEithwy1030/etsy-fee-calculator"
+ads = false
+maintainer = false
