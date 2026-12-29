@@ -1,0 +1,12 @@
+name = "StructKit"
+url = "https://tools.structlab.cn"
+description = "13 free browser tools for PDFs, images, spreadsheets, video and 3D files, processed locally on your device"
+category = "documents"
+tags = ["pdf", "image", "spreadsheet", "video", "3d"]
+
+[access]
+free = true
+no_signup = true
+
+[privacy]
+runs_on_device = true
