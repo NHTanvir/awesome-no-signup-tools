@@ -1,0 +1,8 @@
+name = "QuickSummit Redirect Map Checker"
+url = "https://quicksummit.net/redirect-map-checker/"
+category = "code"
+blurb = "Checks up to 500 planned redirects for loops, chains and conflicting destinations before import."
+client_side = true
+open_source = false
+ads = true
+maintainer = false
