@@ -1,0 +1,8 @@
+name = "AI Subscription Audit"
+url = "https://shukaplanet.com/audit/"
+category = "security"
+blurb = "Finds duplicate AI subscription charges across web, Apple and Google ledgers from a statement CSV, parsed locally."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
