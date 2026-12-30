@@ -1,0 +1,9 @@
+name = "Clipboard Share"
+url = "https://www.clipboardapp.org/en/"
+category = "text"
+blurb = "Shares text and files between browsers: devices on the same Wi-Fi join one screen, others use an invite link. Up to 5GB per file."
+client_side = false
+open_source = true
+repo = "https://github.com/Kangchanghwan/only_ai_project"
+ads = false
+maintainer = false
