@@ -1,0 +1,8 @@
+name = "ToolHQ"
+url = "https://thetoolhq.com/"
+category = "math-maps"
+blurb = "Works out Indian income tax, EMI and GST with the formula shown, plus PDF and exam photo tools; a few lookups query a server."
+client_side = false
+open_source = false
+ads = true
+maintainer = false
