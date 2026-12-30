@@ -1,0 +1,8 @@
+name = "Jijnasu"
+url = "https://jijnasu.co/"
+category = "audio-video"
+blurb = "Plays guided and silent meditations from many traditions, with instructions and sources for each."
+client_side = false
+open_source = false
+ads = false
+maintainer = false
