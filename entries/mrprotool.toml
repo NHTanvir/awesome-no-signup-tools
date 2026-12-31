@@ -1,0 +1,15 @@
+name = "MrProTool"
+
+url = "https://mrprotool.com"
+
+category = "pdf"
+
+blurb = "Free invoice, quote and receipt makers plus freelancer rate and late-fee calculators, in your browser."
+
+client_side = true
+
+open_source = false
+
+ads = false
+
+maintainer = false
