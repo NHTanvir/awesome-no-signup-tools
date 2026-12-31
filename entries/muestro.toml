@@ -1,0 +1,9 @@
+name = "Muestro"
+url = "https://nuance-dev.github.io/muestro/"
+category = "pdf"
+blurb = "Shows what is inside CAD drawings, 3D models, old documents, medical scans and many other files."
+client_side = true
+open_source = true
+repo = "https://github.com/nuance-dev/muestro"
+ads = false
+maintainer = false
