@@ -1,0 +1,15 @@
+name = "ToolOpen"
+
+url = "https://toolopen.me"
+
+category = "code"
+
+blurb = "63 free calculators, converters and generators that run in your browser, with a guide on every tool."
+
+client_side = true
+
+open_source = false
+
+ads = false
+
+maintainer = false
