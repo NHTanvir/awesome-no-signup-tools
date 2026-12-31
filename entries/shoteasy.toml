@@ -1,0 +1,9 @@
+name = "ShotEasy"
+url = "https://shoteasy.fun"
+category = "images"
+blurb = "Beautifies screenshots and edits images, PDFs and QR codes locally in the browser."
+client_side = true
+open_source = true
+repo = "https://github.com/CH563/shot-easy-website"
+ads = true
+maintainer = false
