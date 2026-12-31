@@ -1,0 +1,8 @@
+name = "AI K-Stock Data"
+url = "https://aikstockdata.com/"
+category = "math-maps"
+blurb = "Shows prior-day settled closing prices for KOSPI, KOSDAQ and KONEX stocks with DART filing times; downloads JSON or CSV."
+client_side = false
+open_source = true
+repo = "https://github.com/na77tech-creator/aikstockdata"
+ads = false
