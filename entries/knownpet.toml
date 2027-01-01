@@ -1,0 +1,8 @@
+name = "KnownPet"
+url = "https://knownpet.com/tools"
+category = "math-maps"
+blurb = "Dog and cat calorie, chocolate toxicity, toxic plant and hidden-chicken calculators; optional label photo scan uploads a photo."
+client_side = false
+open_source = false
+ads = false
+maintainer = false
