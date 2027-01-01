@@ -1,0 +1,8 @@
+name = "Cisco Voice Tools"
+url = "https://iptbuzz.github.io/"
+category = "code"
+blurb = "Reads Cisco phone system configs, SIP debugs and call records, and explains errors, routing and number translation."
+client_side = true
+open_source = true
+repo = "https://github.com/iptbuzz/iptbuzz.github.io"
+ads = false
