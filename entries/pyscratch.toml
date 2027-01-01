@@ -1,0 +1,9 @@
+name = "pyScratch"
+url = "https://sivochka.com/pyScratch/en/"
+category = "playgrounds"
+blurb = "Opens Scratch 3.0 projects as Python-like code, runs them on a stage preview and saves them back to .sb3."
+client_side = true
+open_source = true
+repo = "https://github.com/Figarist/pyScratch"
+ads = false
+maintainer = false
