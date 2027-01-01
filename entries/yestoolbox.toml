@@ -1,0 +1,8 @@
+name = "YesToolbox"
+url = "https://yestoolbox.com/"
+category = "pdf"
+blurb = "Merges, signs, unlocks and numbers PDFs, makes ID photos, and tests a keyboard, microphone or screen for dead pixels."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
