@@ -1,0 +1,9 @@
+name = "LocaFact BFSG DSGVO Auditor"
+url = "https://bfsg.locafact.com/"
+category = "security"
+blurb = "Audits raw HTML locally for WCAG 2.2 AA contrast precision and GDPR external Google Fonts or CDN leaks with zero uploads."
+client_side = true
+open_source = true
+repo = "https://github.com/applecore2002-sketch/eu-bfsg-dsgvo-check"
+ads = false
+maintainer = false
