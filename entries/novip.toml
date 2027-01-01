@@ -1,0 +1,9 @@
+name = "NOVIP"
+url = "https://novip.site/en"
+category = "pdf"
+blurb = "About 100 free student tools in the browser: PDF, ID photos, grade calculators. No signup, no watermark."
+client_side = true
+open_source = true
+repo = "https://github.com/stevengongqwe-code/novip-open"
+ads = false
+maintainer = false
