@@ -1,0 +1,9 @@
+name = "Zib"
+url = "https://zibvault.org/"
+category = "text"
+blurb = "Free vault that helps your family find who to call and where your important papers are, with no account needed."
+client_side = false
+open_source = true
+repo = "https://github.com/Santiago1971/zib"
+ads = false
+maintainer = false
