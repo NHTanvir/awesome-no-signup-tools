@@ -1,0 +1,9 @@
+name = "Wedding Seating Chart"
+url = "https://zzdevi.ru/wedding-seating/"
+category = "diagrams"
+blurb = "Plans wedding tables: guest list, drag-and-drop floor plan, auto-arrange by family and seating rules, printable lists."
+client_side = true
+open_source = true
+repo = "https://github.com/zzdevi/wedding-seating"
+ads = false
+maintainer = false
