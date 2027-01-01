@@ -1,0 +1,8 @@
+name = "Bleep a Video"
+url = "https://builtuseful.com/bleep/"
+category = "audio-video"
+blurb = "Puts a beep, a quack or silence over a word in a video and saves it, with the picture copied unchanged."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
