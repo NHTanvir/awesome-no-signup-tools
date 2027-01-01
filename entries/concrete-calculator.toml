@@ -1,0 +1,8 @@
+name = "Concrete Calculator"
+url = "https://concretecalculatorr.store/"
+category = "math-maps"
+blurb = "Concrete volume, waste, pre-mix bags, nominal mixes and cost for slabs, footings, walls and post holes."
+client_side = false
+open_source = false
+ads = false
+maintainer = false
