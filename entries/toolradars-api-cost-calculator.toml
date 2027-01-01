@@ -1,0 +1,8 @@
+name = "ToolRadars API Cost Calculator"
+url = "https://toolradars.com/en/tools/ai-cost/"
+category = "math-maps"
+blurb = "Estimates API costs for repeated requests using separate input and output token counts and custom rates per million tokens."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
