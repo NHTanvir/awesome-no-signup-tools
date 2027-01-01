@@ -1,0 +1,8 @@
+name = "RGB to CMYK Converter"
+url = "https://rgbtocmyk.org/"
+category = "design"
+blurb = "Converts RGB, HEX and HSL colors to CMYK for print with ICC profiles, gamut warnings and Pantone matches."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
