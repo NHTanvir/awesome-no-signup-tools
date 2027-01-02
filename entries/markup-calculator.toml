@@ -1,0 +1,8 @@
+name = "Markup Calculator"
+url = "https://markupcalculator.store/"
+category = "math-maps"
+blurb = "Calculates selling price, gross profit and equivalent gross margin from cost and markup percentage."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
