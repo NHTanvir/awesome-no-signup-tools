@@ -1,0 +1,8 @@
+name = "Pool Volume Calculator"
+url = "https://poolvolumecalculator.site/"
+category = "math-maps"
+blurb = "Pool capacity by shape and water depth in gallons, litres, Imperial gallons and cubic metres, with salt and chlorine sizing."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
