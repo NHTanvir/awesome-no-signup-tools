@@ -1,0 +1,8 @@
+name = "Jobs Every Hour Resume Builder"
+url = "https://jobseveryhour.com/resume/"
+category = "pdf"
+blurb = "Builds a resume from a form and saves it as PDF or Word; opens an old PDF or Word resume to edit."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
