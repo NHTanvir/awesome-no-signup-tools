@@ -1,0 +1,16 @@
+name = "Joule to Calorie Converter"
+url = "https://jouletocalorie.online/"
+category = "math-maps"
+blurb = "Converts joules to calories and back across thermochemical, International Table and food kilocalorie standards."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
+
+
+
+
+
+
+
+
