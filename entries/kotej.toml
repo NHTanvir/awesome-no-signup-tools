@@ -1,0 +1,7 @@
+name = "Kotej"
+url = "https://kotej.app/"
+category = "code"
+blurb = "Compares folders, ZIP/JAR/WAR/EAR archives, XML, JSON and logs on your device, without uploading them."
+client_side = true
+open_source = false
+ads = false
