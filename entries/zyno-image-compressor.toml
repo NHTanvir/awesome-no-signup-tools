@@ -1,0 +1,8 @@
+name = "Zyno Image Compressor"
+url = "https://zynotools.com/image-compressor/"
+category = "images"
+blurb = "Compresses JPG and PNG images to an exact KB size in the browser, no upload."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
