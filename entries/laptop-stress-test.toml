@@ -1,0 +1,9 @@
+name = "Laptop Stress Test"
+url = "https://yorben.me/laptop-test/"
+category = "security"
+blurb = "Runs every processor core at full speed and shows how much of its top speed your laptop keeps once it gets hot."
+client_side = true
+open_source = true
+repo = "https://github.com/Yvsleyen00941/laptop-stress-test"
+ads = false
+maintainer = false
