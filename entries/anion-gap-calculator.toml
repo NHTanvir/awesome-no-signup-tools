@@ -1,0 +1,8 @@
+name = "Anion Gap Calculator"
+url = "https://aniongapcalculator.online/"
+category = "math-maps"
+blurb = "Educational anion gap calculator (not medical advice) with albumin correction, potassium option and US/SI units."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
