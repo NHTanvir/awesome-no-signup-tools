@@ -1,0 +1,9 @@
+name = "Strait of Hormuz Surcharge & Incoterms 2020 Responsibility Checker"
+url = "https://dukyoung1537-dot.github.io/hormuz-incoterms-kit/"
+category = "math-maps"
+blurb = "Estimates Strait of Hormuz carrier surcharge ranges per container and checks Incoterms 2020 responsibility, parsing shipment CSV locally."
+client_side = true
+open_source = true
+repo = "https://github.com/dukyoung1537-dot/hormuz-incoterms-kit"
+ads = false
+maintainer = false
