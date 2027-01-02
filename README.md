@@ -132,6 +132,7 @@ Cut sound and video, and write short tunes.
 - [BeepBox](https://www.beepbox.co/) - Writes short chiptunes and stores the song in the link. Runs on your device, [open source](https://github.com/johnnesky/beepbox), tested 2026-12-23.
 - [Song Maker](https://musiclab.chromeexperiments.com/Song-Maker/) - Plays a melody that you paint on a grid. Runs on your device, tested 2026-12-23.
 - [SoundTestHQ Audio Quality Test](https://soundtesthq.com/audio-quality-test) - Analyzes local WAV/FLAC/MP3 files for peak dBFS, clipping, and FFT spectral cutoff in browser RAM, plus a blind listening quiz. Runs on your device, not tested yet.
+- [SponsorRadar Aircheck](https://www.sponsorradar.io/tools/aircheck) - Free no-signup podcast proof-of-read verifier and sponsorship CPM/ROI benchmark tool.
 
 ## Privacy and Security Checks
 
