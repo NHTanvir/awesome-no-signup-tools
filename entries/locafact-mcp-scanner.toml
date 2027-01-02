@@ -1,0 +1,9 @@
+name = "LocaFact MCP Scanner"
+url = "https://mcpscan.locafact.com/"
+category = "security"
+blurb = "Scans MCP server configs and SKILL.md files offline for OWASP prompt injection and checks SHA-256 rug-pull lockfiles."
+client_side = true
+open_source = true
+repo = "https://github.com/applecore2002-sketch/mcp-skill-security-scanner"
+ads = false
+maintainer = false
