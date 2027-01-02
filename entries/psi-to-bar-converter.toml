@@ -1,0 +1,8 @@
+name = "PSI to Bar Converter"
+url = "https://psitobar.online/"
+category = "math-maps"
+blurb = "Converts PSI and bar both ways with NIST constants, gauge and absolute modes, kPa and MPa results and a printable chart."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
