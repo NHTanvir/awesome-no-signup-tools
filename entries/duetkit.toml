@@ -1,0 +1,8 @@
+name = "DuetKit"
+url = "https://duetkit.is-an.ai/"
+category = "math-maps"
+blurb = "Checks Claude Duet availability by billing country and plan, and shows when to ask a Team owner about access."
+client_side = false
+open_source = false
+ads = false
+maintainer = false
