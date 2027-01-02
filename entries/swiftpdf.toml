@@ -1,0 +1,9 @@
+name = "SwiftPDF"
+url = "https://swiftpdf-tools-242.pages.dev/compress-pdf/"
+category = "pdf"
+blurb = "36 PDF tools in your browser: compress to exact sizes, merge, split, convert, sign. No upload, no sign-up."
+client_side = true
+open_source = true
+repo = "https://github.com/brito-dev-pdf/swiftpdf"
+ads = false
+maintainer = false
