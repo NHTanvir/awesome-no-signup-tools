@@ -1,0 +1,8 @@
+name = "VideoTranslator Tools"
+url = "https://videotranslator.org/tools"
+category = "audio-video"
+blurb = "Browser video, audio, and subtitle converters (MP4, WebM, WAV, MP3, SRT, VTT, ASS) powered by FFmpeg.wasm with no signup or ads."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
