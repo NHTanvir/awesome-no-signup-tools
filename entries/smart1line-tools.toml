@@ -1,0 +1,7 @@
+name = "smart1line tools"
+url = "https://tools.smart1line.com/"
+category = "pdf"
+blurb = "Opens and converts SQLite, Parquet, CHM, DXF, KML, XPS, WPS and time clock files in the browser."
+client_side = true
+open_source = false
+ads = false
