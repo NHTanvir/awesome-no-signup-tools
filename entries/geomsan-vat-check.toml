@@ -1,0 +1,8 @@
+name = "Geomsan VAT Check"
+url = "https://geomsan-vat-check.pages.dev/"
+category = "math-maps"
+blurb = "Estimates Korean 2027 VAT for general and simplified businesses from gross sales and purchases, in the browser."
+client_side = true
+open_source = false
+ads = false
+maintainer = false
